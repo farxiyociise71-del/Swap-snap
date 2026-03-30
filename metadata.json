@@ -1,0 +1,5 @@
+{
+  "name": "SwapSnap",
+  "description": "A visual-only marketplace for exchanging items using videos and photos instead of money.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
